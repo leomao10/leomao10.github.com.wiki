@@ -1,8 +1,6 @@
 # Git
 
-Git is a distributed source control management system. 
-
-It is very powerful and very fast.
+You know it is good :)
 
 ## First time system setup
 
