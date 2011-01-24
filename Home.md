@@ -5,6 +5,6 @@ Here are thing I am currently interested in:
 
 * Mac Os X
 * Rails
-* Git
+* [[Git | git]]
 * RVM
 * [[PostgreSQL | postgres]]
