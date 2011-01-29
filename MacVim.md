@@ -8,6 +8,15 @@ Simply install macvim using homebrew:
 
 ` sudo brew install macvim`
 
-and install [dotfiles](https://github.com/mynameisrufus/dotfiles)(Thanks to: Rufus)
+and follow the instructions in [dotfiles](https://github.com/mynameisrufus/dotfiles) to setup MacVim
 
 ## First Try
+
+open your project with MacVim
+
+```
+cd ~/my_project
+mvim .
+```
+
+Then you will see the NERDTree for your project. It would be a good to take few minus time to look at NERDTree's help.
