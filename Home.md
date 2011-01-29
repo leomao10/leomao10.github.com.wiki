@@ -8,3 +8,4 @@ Here are thing I am currently interested in:
 * [[Git | git]]
 * RVM
 * [[PostgreSQL | postgres]]
+* [[MacVim | MacVim]]
