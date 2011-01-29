@@ -20,3 +20,7 @@ mvim .
 ```
 
 Then you will see the NERDTree for your project. It would be a good to take few minus time to look at NERDTree's help.
+
+## Useful Keys for NERDTree
+* Open NERDTree: `:NERDTree`
+* Open a new split: `i`
