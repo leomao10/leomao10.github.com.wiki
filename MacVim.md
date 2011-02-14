@@ -24,3 +24,10 @@ Then you will see the NERDTree for your project. It would be a good to take few 
 ## Useful Keys for NERDTree
 * Open NERDTree: `:NERDTree`
 * Open a new split: `i`
+
+## CTags
+
+Create CTags for a Rails project
+```
+ctags -R --exclude=.git --exclude=log * ~/.rvm/gems/ruby-head/*
+```
