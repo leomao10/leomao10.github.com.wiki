@@ -48,6 +48,9 @@ To be edited
 
 ## Useful Command
 
+* \d: Describe an object(databases, tables) in postgreSQL
+* \q: Quit
+ 
 ## Replication
 
 ### Hot Standby
