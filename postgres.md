@@ -47,3 +47,11 @@ contains support for command-line editing
 To be edited
 
 ## Useful Command
+
+## Replication
+
+### Hot Standby
+
+### Warm Standby
+
+### Cold Standby
