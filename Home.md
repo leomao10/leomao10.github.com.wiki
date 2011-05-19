@@ -9,3 +9,4 @@ Here are thing I am currently interested in:
 * RVM
 * [[PostgreSQL | postgres]]
 * [[MacVim | MacVim]]
+* [[TextMate | TextMate]]
