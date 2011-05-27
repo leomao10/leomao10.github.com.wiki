@@ -14,3 +14,9 @@ or
 ## RubyGem
 
 * [[Downgrade/upgrade to another version | http://rubygems.rubyforge.org/rubygems-update/UPGRADING_rdoc.html]]
+
+* In lastest RubyGem, it will throw an Error related to Thread::Mutex, see this post for the solution
+[[http://stackoverflow.com/questions/5176782/uninitialized-constant-activesupportdependenciesmutex-nameerror/5412085#5412085]]
+
+## Rake
+
