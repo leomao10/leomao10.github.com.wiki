@@ -8,7 +8,11 @@ Following steps are base on assumption that Homebrew is already installed in Mac
 
 #### Install PostgreSQL library:
 
-  `sudo brew install postgres`
+  `brew install postgres`
+
+There will be lots of informations shown on your console after you install PostgreSQL. And you can ask homebrew to show it again using this command
+
+  `brew info postgres`
 
 #### Setup after first install
 
