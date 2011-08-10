@@ -6,7 +6,7 @@ Here are thing I am currently interested in:
 * Mac Os X
 * [[Rails]]
 * [[Git | git]]
-* RVM
+* [[RVM]]
 * [[PostgreSQL | postgres]]
 * [[MacVim | MacVim]]
 * [[TextMate | TextMate]]
