@@ -33,6 +33,9 @@ You could start/stop service with these commands:
 
   Stop Service:  `pg_ctl -D /usr/local/var/postgres stop -s -m fast`
 
+  Reload Service: `pg_ctl reload -D /usr/local/var/postgres/`
+  It is quit useful when you change the conf file and don't want to stop the postgresql
+
 If everything is alright up until now, you should be able to run postgres client application:
 
   `psql --verson`
