@@ -3,7 +3,7 @@ This is the Home page for leo's knowledge base repository.
 
 Here are thing I am currently interested in:
 
-* Mac Os X
+* [[Mac Os X]]
 * [[Rails]]
 * [[Git | git]]
 * [[RVM]]
