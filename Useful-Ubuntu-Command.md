@@ -16,6 +16,7 @@ Here are some useful ubuntu commands.
   ```
   sudo parted -l
   ```
+
 - List top 6 biggest files under a folder
   ```
   sudo du -hsx /* | sort -rh | head -6
